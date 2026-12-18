@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="First Light, a fictional North Relay coffee launch. View the portfolio concept and test the waitlist.">
+<title>First Light Coffee | North Relay</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header shell">
+<a href="#" class="brand" aria-label="North Relay home"><span class="brand-mark" aria-hidden="true"></span>NORTH<span>RELAY</span></a>
+<nav aria-label="Main navigation"><a class="nav-detail" href="#coffee">The coffee</a><a class="small-button" href="#waitlist">Join the waitlist</a></nav>
+</header>
+<main id="main">
+<section class="hero shell" aria-labelledby="hero-title">
+  <div class="hero-copy">
+    <p class="eyebrow"><span></span> NORTH RELAY · COFFEE RELEASE</p>
+    <h1 id="hero-title">First<br>Light<span>.</span></h1>
+    <p class="lede">A bright, easy-drinking roast for the first cup of the day.</p>
+    <a class="action" href="#waitlist">Join the waitlist</a>
+    <p class="note">Portfolio concept by Valorè Dev</p>
+  </div>
+  <figure class="hero-visual">
+    <img src="first-light.webp" width="1536" height="1024" alt="First Light coffee in an ivory bag against a sunlit vermilion studio backdrop" fetchpriority="high">
+    <figcaption>FIRST LIGHT <span>WHOLE BEAN / 250 G</span></figcaption>
+  </figure>
+</section>
+<section id="coffee" class="coffee shell" aria-labelledby="coffee-title">
+  <div><p class="eyebrow">THE ROAST</p><h2 id="coffee-title">Bright and balanced</h2></div>
+  <div class="product-detail"><p>First Light is a medium roast with an orange-peel lift, a caramel sweetness and a cocoa finish. Brew it as a filter coffee or pull it as an espresso.</p>
+  <dl><div><dt>Tasting notes</dt><dd>Orange peel, caramel, cocoa</dd></div><div><dt>Format</dt><dd>250 g whole bean</dd></div></dl></div>
+</section>
+<section id="waitlist" class="wait-section" aria-labelledby="wait-title">
+  <div class="shell wait-inner">
+  <div><p class="eyebrow">THE FIRST BATCH</p><h2 id="wait-title">On the list</h2><p class="wait-lede">Try the waitlist flow using a sample email. This is a fictional launch.</p></div>
+  <div>
+  <form id="signup" novalidate>
+    <label for="email">Email address</label>
+    <div class="field-row"><input id="email" name="email" type="email" autocomplete="off" required maxlength="254" placeholder="you@example.com" aria-describedby="form-hint form-status"><button type="submit">Join the waitlist</button></div>
+    <div class="form-notes"><p id="form-hint">Use an example.com or .test address. No email is sent.</p><button id="fill" type="button">Use test email</button></div>
+    <p id="form-status" class="form-status" role="status" aria-live="polite" tabindex="-1" hidden></p>
+  </form>
+  </div>
+  </div>
+</section>
+</main>
+<footer class="shell site-footer"><a href="#" class="brand">NORTH<span>RELAY</span></a><p>Fictional campaign · Design and build by Valorè Dev</p></footer>
+</body>
+</html>
