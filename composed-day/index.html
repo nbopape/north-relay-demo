@@ -2,11 +2,12 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Composed Day · Sample planner</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f5f2e9;color:#16373c;font:16px/1.55 system-ui,sans-serif}main{max-width:850px;padding:24px;margin:auto}header,li{display:flex;align-items:center;justify-content:space-between;gap:1rem}header{padding:16px 0 22px;border-bottom:1px solid #bccdc5}header strong{font:600 22px Georgia,serif}a{color:#163e45}h1,h2{font-family:Georgia,serif;font-weight:400}h1{font-size:clamp(38px,6vw,60px);line-height:1.05;margin:32px 0 12px}h2{font-size:25px;margin:0 0 12px}section{background:#fffdf8;border:1px solid #d7dfdc;border-radius:14px;padding:22px;margin:18px 0}ul{list-style:none;padding:0;margin:0}li{padding:12px 0;border-bottom:1px solid #e0e6e0}li:last-child{border:0}time{font-variant-numeric:tabular-nums;white-space:nowrap}button{font:inherit;border:1px solid #163e45;border-radius:8px;background:#163e45;color:white;padding:9px 15px;cursor:pointer}button+button{background:transparent;color:#163e45}button:disabled{opacity:.45}#status{min-height:1.6em}small{color:#436659}
-</style></head><body><main><header><strong>Composed Day</strong><a href="https://ntlhanes-composed-day.valorecollective.chatgpt.site/">Open full planner</a></header>
+</style></head><body><main><header><strong>Composed Day</strong><small>Public demo</small></header>
 <h1>Plan around an interruption.</h1><p>Try a sample day. Add a delay and see how the remaining work fits around a fixed appointment.</p>
 <section><h2>Today’s plan</h2><ul id="plan"></ul></section>
 <button id="delay" type="button">Add 15-minute delay</button> <button id="reset" type="button">Reset day</button>
-<p id="status" role="status"></p></main><script>
+<p id="status" role="status"></p>
+<p><a href="https://ntlhanes-composed-day.valorecollective.chatgpt.site/">Open full planner (ChatGPT sign-in required)</a></p></main><script>
 const tasks = [['Draft a proposal',45],['Review the budget',30],['Prepare meeting notes',20]];
 const meetingStart = 600, meetingEnd = 630;
 let delay = 0;
